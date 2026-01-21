@@ -1,0 +1,2594 @@
+{
+  "products": [
+    {
+      "id": 7787944312875,
+      "title": "Mochila Infantil Game Azul",
+      "handle": "mochila-juvenil-gamestart-azul",
+      "body_html": "\u003Cp\u003E\u003Cspan data-sheets-root=\"1\"\u003EConfeccionadas em PVC com aplicação de pelúcia e chaveiro em PVC. Chaveiro personalizado\u003Cbr\u003E17 polegadas\u003C/span\u003E\u003C/p\u003E",
+      "published_at": "2026-01-14T20:26:06-03:00",
+      "created_at": "2026-01-14T16:17:56-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42697698836523,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000027-2",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7787944312875,
+          "created_at": "2026-01-14T16:17:56-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36438835200043,
+          "created_at": "2026-01-15T15:05:50-03:00",
+          "position": 1,
+          "updated_at": "2026-01-15T15:05:52-03:00",
+          "product_id": 7787944312875,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Clio_-_Game_Mode_-_Azul_e_Laranja.jpg?v=1768500352",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36438837100587,
+          "created_at": "2026-01-15T15:06:17-03:00",
+          "position": 2,
+          "updated_at": "2026-01-15T15:06:19-03:00",
+          "product_id": 7787944312875,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Game_Mode_-_Azul_e_Laranja.jpg?v=1768500379",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7787944378411,
+      "title": "Mochila Infantil Game Preta",
+      "handle": "mochila-infantil-game-preto",
+      "body_html": "\u003Cp\u003E\u003Cspan data-sheets-root=\"1\"\u003E\u003Cspan dir=\"auto\" style=\"vertical-align: inherit;\"\u003E\u003Cspan dir=\"auto\" style=\"vertical-align: inherit;\"\u003EConfeccionadas em PVC com aplicação de pelúcia e chaveiro em PVC. Chaveiro personalizado \u003C/span\u003E\u003C/span\u003E\u003Cbr\u003E\u003Cspan dir=\"auto\" style=\"vertical-align: inherit;\"\u003E\u003Cspan dir=\"auto\" style=\"vertical-align: inherit;\"\u003E17 polegadas\u003C/span\u003E\u003C/span\u003E\u003C/span\u003E\u003C/p\u003E",
+      "published_at": "2026-01-14T17:31:20-03:00",
+      "created_at": "2026-01-14T16:18:03-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42697698902059,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000027-1",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7787944378411,
+          "created_at": "2026-01-14T16:18:03-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36438838247467,
+          "created_at": "2026-01-15T15:07:13-03:00",
+          "position": 1,
+          "updated_at": "2026-01-15T15:07:20-03:00",
+          "product_id": 7787944378411,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Clio_-_Game_Mode_-_Preta_e_Verde.jpg?v=1768500440",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36438838181931,
+          "created_at": "2026-01-15T15:07:07-03:00",
+          "position": 2,
+          "updated_at": "2026-01-15T15:07:20-03:00",
+          "product_id": 7787944378411,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Game_Mode_-_Preta_e_Verde.jpg?v=1768500440",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7787756519467,
+      "title": "Mochila Infantil Homem-Aranha - Miles Morales",
+      "handle": "mochila-infantil-homem-aranha-miles-morales",
+      "body_html": "\u003Cp\u003E\u003Cstrong\u003EMaterial produzido: \u003C/strong\u003EMochila feita de poliéster e frente da mochila feita de PVC reticulado.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EPuxadores Personalizados:\u003C/strong\u003E Em Metal pintado, os puxadores de zíper são personalizados com um design exclusivo, oferecendo um toque único à mochila.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EBolsos Laterais:\u003C/strong\u003E Perfeitos para armazenar garrafas de água, guarda-chuvas ou pequenos itens de acesso rápido.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EAlças Ajustáveis e Acolchoadas:\u003C/strong\u003E Garantem conforto durante o uso prolongado, adaptando-se facilmente a diferentes tamanhos de usuário.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003ETécnica frontal:\u003C/strong\u003E PVC reticulado.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EAlça de mão: \u003C/strong\u003Etira de poliéster.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EMaterial:\u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003EPoliéster 420D\u003C/p\u003E\n\u003Cp\u003EDIMENSÕES:\u003C/p\u003E\n\u003Cp\u003E- Largura: 30cm\u003C/p\u003E\n\u003Cp\u003E- Altura: 40cm\u003C/p\u003E\n\u003Cp\u003E- Comprimento: 15cm\u003C/p\u003E",
+      "published_at": "2026-01-14T10:17:12-03:00",
+      "created_at": "2026-01-14T10:02:26-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42696402599979,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000014",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7787756519467,
+          "created_at": "2026-01-14T10:02:27-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36119429742635,
+          "created_at": "2025-12-01T09:54:14-03:00",
+          "position": 1,
+          "updated_at": "2026-01-14T11:50:32-03:00",
+          "product_id": 7787756519467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Frente_-_Homem-Aranha_Miles_Morales.jpg?v=1768402232",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36119431741483,
+          "created_at": "2025-12-01T09:54:40-03:00",
+          "position": 2,
+          "updated_at": "2026-01-14T11:50:32-03:00",
+          "product_id": 7787756519467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/HOMEM-ARANHA_MILES_MORALES.jpg?v=1768402232",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36119429775403,
+          "created_at": "2025-12-01T09:54:14-03:00",
+          "position": 3,
+          "updated_at": "2026-01-14T10:17:12-03:00",
+          "product_id": 7787756519467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Lateral_-_Homem-Aranha_Miles_Morales.jpg?v=1768396632",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36119429873707,
+          "created_at": "2025-12-01T09:54:14-03:00",
+          "position": 4,
+          "updated_at": "2026-01-14T10:17:12-03:00",
+          "product_id": 7787756519467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Costas_-_Homem-Aranha_Miles_Morales.jpg?v=1768396632",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7742389223467,
+      "title": "Kit Uniforme - Inverno",
+      "handle": "kit-uniforme-inverno",
+      "body_html": "\u003Cp\u003EMais praticidade e economia para o ano letivo!\u003Cbr data-end=\"189\" data-start=\"186\"\u003EO \u003Cstrong data-end=\"223\" data-start=\"191\"\u003EKit Uniforme Escolar Oficial\u003C/strong\u003E é composto por \u003Cstrong data-end=\"254\" data-start=\"239\"\u003E6 camisetas, 1 Jaquetas, 1 Moletom, 2 Calças, 6 Pares de meias e 1 Par de Tênis\u003C/strong\u003E no padrão da rede municipal de ensino de São Paulo. Ideal para garantir que seu filho tenha sempre peças limpas e confortáveis para a rotina escolar.\u003C/p\u003E",
+      "published_at": "2025-11-24T09:59:39-03:00",
+      "created_at": "2025-11-19T16:54:06-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Uniforme",
+      "tags": [
+        "uniforme"
+      ],
+      "variants": [
+        {
+          "id": 42506907123755,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "539.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7742389223467,
+          "created_at": "2025-11-19T16:54:06-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36276612137003,
+          "created_at": "2026-01-05T10:33:35-03:00",
+          "position": 1,
+          "updated_at": "2026-01-05T10:33:48-03:00",
+          "product_id": 7742389223467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/ComboInverno_1.jpg?v=1767620028",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882483755,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 2,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742389223467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-8_1109648a-d458-4fd0-9457-cee129e0d150.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882516523,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 3,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742389223467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-11_13220eae-51e4-4de7-a451-30287d249673.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 34749538074667,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 4,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742389223467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/4652eaa1300ba348ac98dff418c2b18e.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 34749538107435,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 5,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742389223467,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/2cdc7ee40ed2f3740f947ce632287528.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7742386339883,
+      "title": "Kit Uniforme - Dia a Dia (Sem tênis)",
+      "handle": "kit-uniforme-dia-a-dia",
+      "body_html": "\u003Cp\u003EMais praticidade e economia para o ano letivo!\u003Cbr data-start=\"186\" data-end=\"189\"\u003EO \u003Cstrong data-start=\"191\" data-end=\"223\"\u003EKit Uniforme Escolar Oficial\u003C/strong\u003E é composto por \u003Cstrong data-start=\"239\" data-end=\"254\"\u003E5 camisetas, 2 Jaquetas, 1 Moletom, 2 Calças, 2 Bermuda e 5 Pares de meias,\u003C/strong\u003E no padrão da rede municipal de ensino de São Paulo. Ideal para garantir que seu filho tenha sempre peças limpas e confortáveis para a rotina escolar.\u003C/p\u003E",
+      "published_at": "2025-11-24T09:59:38-03:00",
+      "created_at": "2025-11-19T16:46:11-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Uniforme",
+      "tags": [
+        "uniforme"
+      ],
+      "variants": [
+        {
+          "id": 42506888904747,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "561.22",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7742386339883,
+          "created_at": "2025-11-19T16:46:11-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36276607909931,
+          "created_at": "2026-01-05T10:29:02-03:00",
+          "position": 1,
+          "updated_at": "2026-01-05T10:29:15-03:00",
+          "product_id": 7742386339883,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Combo-diaadia_semtenis.jpg?v=1767619755",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882483755,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 2,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742386339883,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-8_1109648a-d458-4fd0-9457-cee129e0d150.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882516523,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 3,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742386339883,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-11_13220eae-51e4-4de7-a451-30287d249673.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 34749538074667,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 4,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742386339883,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/4652eaa1300ba348ac98dff418c2b18e.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 34749538107435,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 5,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742386339883,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/2cdc7ee40ed2f3740f947ce632287528.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7742382112811,
+      "title": "Kit Uniforme - Sugestão Prefeitura",
+      "handle": "kit-uniforme-prefeitura",
+      "body_html": "\u003Cp\u003EMais praticidade e economia para o ano letivo!\u003Cbr data-end=\"189\" data-start=\"186\"\u003EO \u003Cstrong data-end=\"223\" data-start=\"191\"\u003EKit Uniforme Escolar Oficial\u003C/strong\u003E é composto por \u003Cstrong data-end=\"254\" data-start=\"239\"\u003E5 camisetas, 1 Jaqueta, 1 Moletom, 2 Calças, 1 Bermuda, 5 Pares de meias e 1 Par de Tênis,\u003C/strong\u003E no padrão da rede municipal de ensino de São Paulo. Ideal para garantir que seu filho tenha sempre peças limpas e confortáveis para a rotina escolar.\u003C/p\u003E",
+      "published_at": "2025-11-24T09:59:38-03:00",
+      "created_at": "2025-11-19T16:31:44-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Uniforme",
+      "tags": [
+        "uniforme"
+      ],
+      "variants": [
+        {
+          "id": 42506861477931,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "149.24",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7742382112811,
+          "created_at": "2025-11-19T16:31:44-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36283280818219,
+          "created_at": "2026-01-06T10:08:04-03:00",
+          "position": 1,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742382112811,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Combo_-_Sugestao_Prefeitura_b753d3ea-13a9-4dba-a646-8da9e15a1f8a.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882483755,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 2,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742382112811,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-8_1109648a-d458-4fd0-9457-cee129e0d150.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882516523,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 3,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742382112811,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-11_13220eae-51e4-4de7-a451-30287d249673.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 34749538074667,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 4,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742382112811,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/4652eaa1300ba348ac98dff418c2b18e.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 34749538107435,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 5,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742382112811,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/2cdc7ee40ed2f3740f947ce632287528.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7742378901547,
+      "title": "Kit Uniforme - Inverno (Sem Tênis)",
+      "handle": "kit-reserva-uniforme-inverno-semtenis",
+      "body_html": "\u003Cp\u003EMais praticidade e economia para o ano letivo!\u003Cbr data-start=\"186\" data-end=\"189\"\u003EO \u003Cstrong data-start=\"191\" data-end=\"223\"\u003EKit Uniforme Escolar Oficial\u003C/strong\u003E é composto por \u003Cstrong data-start=\"239\" data-end=\"254\"\u003E6 camisetas, 1 Jaquetas, 1 Moletom, 2 Calças e 6 Pares de meias,\u003C/strong\u003E no padrão da rede municipal de ensino de São Paulo. Ideal para garantir que seu filho tenha sempre peças limpas e confortáveis para a rotina escolar.\u003C/p\u003E",
+      "published_at": "2025-11-24T09:59:37-03:00",
+      "created_at": "2025-11-19T16:28:48-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Uniforme",
+      "tags": [
+        "uniforme"
+      ],
+      "variants": [
+        {
+          "id": 42506844766251,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "459.41",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7742378901547,
+          "created_at": "2025-11-19T16:28:48-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 36276611252267,
+          "created_at": "2026-01-05T10:32:36-03:00",
+          "position": 1,
+          "updated_at": "2026-01-05T10:32:56-03:00",
+          "product_id": 7742378901547,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/ComboInverno_SemTenis.jpg?v=1767619976",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882483755,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 2,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742378901547,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-8_1109648a-d458-4fd0-9457-cee129e0d150.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35651882516523,
+          "created_at": "2025-09-16T16:19:00-03:00",
+          "position": 3,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742378901547,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UseUniformes-11_13220eae-51e4-4de7-a451-30287d249673.jpg?v=1767704907",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 34749538074667,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 4,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742378901547,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/4652eaa1300ba348ac98dff418c2b18e.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 34749538107435,
+          "created_at": "2025-05-14T09:43:17-03:00",
+          "position": 5,
+          "updated_at": "2026-01-06T10:08:27-03:00",
+          "product_id": 7742378901547,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/2cdc7ee40ed2f3740f947ce632287528.jpg?v=1767704907",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726908047403,
+      "title": "Mochila Juvenil DC Shoes",
+      "handle": "mochila-juvenil-dc-shoes",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Juvenil DC Shoes\u003C/strong\u003E é perfeita para quem busca estilo urbano, conforto e praticidade na rotina escolar.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, ela oferece amplo espaço para cadernos, livros e acessórios.\u003Cbr\u003EProduzida com \u003Cstrong\u003Efrente sublimada e PVC patch da DC Shoes\u003C/strong\u003E, possui \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E para garrafinhas, \u003Cstrong\u003Eforro personalizado\u003C/strong\u003E e \u003Cstrong\u003Epuxador de metal resistente\u003C/strong\u003E, garantindo durabilidade e design moderno.\u003Cbr\u003ELeve e funcional, com \u003Cstrong\u003Eapenas 0,500kg\u003C/strong\u003E, é ideal para estudantes que querem unir atitude, conforto e qualidade no dia a dia.\u003C/p\u003E",
+      "published_at": "2025-11-04T13:42:52-03:00",
+      "created_at": "2025-10-29T13:42:28-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440537964587,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHT-000009",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726908047403,
+          "created_at": "2025-10-29T13:42:28-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35970390229035,
+          "created_at": "2025-11-04T15:08:53-03:00",
+          "position": 1,
+          "updated_at": "2025-11-04T15:08:54-03:00",
+          "product_id": 7726908047403,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Frente_-_DC_Shoes.jpg?v=1762279734",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36018066882603,
+          "created_at": "2025-11-14T08:23:53-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T08:23:59-03:00",
+          "product_id": 7726908047403,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/DC_SHOES.jpg?v=1763119439",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35970390261803,
+          "created_at": "2025-11-04T15:08:53-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T08:23:59-03:00",
+          "product_id": 7726908047403,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Costas_-_DC_Shoes.jpg?v=1763119439",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35970390196267,
+          "created_at": "2025-11-04T15:08:53-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T08:23:59-03:00",
+          "product_id": 7726908047403,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Lateral_-_DC_Shoes.jpg?v=1763119439",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35970390163499,
+          "created_at": "2025-11-04T15:08:53-03:00",
+          "position": 5,
+          "updated_at": "2025-11-14T08:23:59-03:00",
+          "product_id": 7726908047403,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Interno_-_DC_Shoes.jpg?v=1763119439",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7392353681451,
+      "title": "Mochila Baby Vaca Rosa",
+      "handle": "mochila-vaca-rosa",
+      "body_html": "\u003Cp\u003EA \u003Cstrong data-end=\"95\" data-start=\"64\"\u003EMochila Baby  Vaca Rosa\u003C/strong\u003E encanta pela delicadeza e conforto, ideal para acompanhar os pequenos na escola ou passeios. Produzida em \u003Cstrong data-end=\"233\" data-start=\"202\"\u003Epoliéster de alta qualidade\u003C/strong\u003E, possui \u003Cstrong data-end=\"284\" data-start=\"242\"\u003Efrente em silk com detalhes em pelúcia\u003C/strong\u003E, garantindo um visual fofo e acabamento durável.\u003Cbr data-end=\"336\" data-start=\"333\"\u003ECom \u003Cstrong data-end=\"368\" data-start=\"340\"\u003Etamanho 13 polegadas (33Ax27L12P)\u003C/strong\u003E, oferece espaço suficiente para levar cadernos, lancheira e acessórios com praticidade.\u003C/p\u003E",
+      "published_at": "2025-11-04T11:22:47-03:00",
+      "created_at": "2025-06-05T08:29:14-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 41747444662315,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCH_INF_VACA_VERDE",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "99.90",
+          "grams": 0,
+          "compare_at_price": "99.90",
+          "position": 1,
+          "product_id": 7392353681451,
+          "created_at": "2025-06-05T08:29:14-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35966335254571,
+          "created_at": "2025-11-04T11:20:55-03:00",
+          "position": 1,
+          "updated_at": "2025-11-04T11:20:57-03:00",
+          "product_id": 7392353681451,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaBabyVacaRosa-Clio_a0f76e04-f466-42d6-86a3-e3980dd062e5.jpg?v=1762266057",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039197392939,
+          "created_at": "2025-11-18T17:38:30-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:38:32-03:00",
+          "product_id": 7392353681451,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/VACAROSA.jpg?v=1763498312",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7728715661355,
+      "title": "Mochila Kids Patrulha Canina Fire",
+      "handle": "mochila-kids-patrulha-canina-fire",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Patrulha Canina - Xeryus\u003C/strong\u003E é perfeita para os pequenos fãs dos filhotes mais corajosos da TV.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, ela oferece espaço ideal para cadernos, livros e materiais escolares.\u003Cbr\u003EProduzida com \u003Cstrong\u003Efrente em PVC vincado com acabamento em glitter\u003C/strong\u003E, traz brilho e resistência em um design divertido e colorido.\u003Cbr\u003EPossui \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E para garrafinhas e \u003Cstrong\u003Epuxador de metal durável\u003C/strong\u003E, garantindo praticidade e conforto no uso diário.\u003Cbr\u003ECom \u003Cstrong\u003Epeso leve de 0,700kg\u003C/strong\u003E, é a escolha certa para acompanhar a rotina escolar com alegria e muito estilo.\u003C/p\u003E",
+      "published_at": "2025-11-03T15:34:51-03:00",
+      "created_at": "2025-10-31T15:40:51-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42449454661675,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000017-2",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7728715661355,
+          "created_at": "2025-10-31T15:40:51-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35960060215339,
+          "created_at": "2025-11-03T14:44:52-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T14:45:04-03:00",
+          "product_id": 7728715661355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Frente_-_Patrulha_Canina_-_Fire.jpg?v=1762191904",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039118782507,
+          "created_at": "2025-11-18T17:09:12-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:09:17-03:00",
+          "product_id": 7728715661355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PATRULHACANINAFIRE.jpg?v=1763496557",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35960060248107,
+          "created_at": "2025-11-03T14:44:53-03:00",
+          "position": 3,
+          "updated_at": "2025-11-18T17:09:17-03:00",
+          "product_id": 7728715661355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Lateral_-_Patrulha_Canina_-_Fire.jpg?v=1763496557",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35960060182571,
+          "created_at": "2025-11-03T14:44:52-03:00",
+          "position": 4,
+          "updated_at": "2025-11-18T17:09:17-03:00",
+          "product_id": 7728715661355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Costas_-_Patrulha_Canina_-_Fire.jpg?v=1763496557",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7518160748587,
+      "title": "Mochila Kids Patrulha Canina - Xeryus",
+      "handle": "mochila-infantil-personagem-patrulha-canina",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Patrulha Canina - Xeryus\u003C/strong\u003E é perfeita para os pequenos fãs dos filhotes mais corajosos da TV.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, ela oferece espaço ideal para cadernos, livros e materiais escolares.\u003Cbr\u003EProduzida com \u003Cstrong\u003Efrente em PVC vincado com acabamento em glitter\u003C/strong\u003E, traz brilho e resistência em um design divertido e colorido.\u003Cbr\u003EPossui \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E para garrafinhas e \u003Cstrong\u003Epuxador de metal durável\u003C/strong\u003E, garantindo praticidade e conforto no uso diário.\u003Cbr\u003ECom \u003Cstrong\u003Epeso leve de 0,700kg\u003C/strong\u003E, é a escolha certa para acompanhar a rotina escolar com alegria e muito estilo.\u003C/p\u003E",
+      "published_at": "2025-11-03T13:26:05-03:00",
+      "created_at": "2025-09-02T12:01:45-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42133033386027,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000017",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7518160748587,
+          "created_at": "2025-09-02T12:01:45-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35532367134763,
+          "created_at": "2025-09-02T15:41:09-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T09:56:54-03:00",
+          "product_id": 7518160748587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaPatrulhaCanina-Xeryus.jpg?v=1762174614",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039116587051,
+          "created_at": "2025-11-18T17:08:48-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:08:52-03:00",
+          "product_id": 7518160748587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PATRULHACANINA.jpg?v=1763496532",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35532367101995,
+          "created_at": "2025-09-02T15:41:09-03:00",
+          "position": 3,
+          "updated_at": "2025-11-18T17:08:52-03:00",
+          "product_id": 7518160748587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaPatrulhaCanina-Lateral-Xeryus.jpg?v=1763496532",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35532367069227,
+          "created_at": "2025-09-02T15:41:09-03:00",
+          "position": 4,
+          "updated_at": "2025-11-18T17:08:52-03:00",
+          "product_id": 7518160748587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaPatrulhaCanina-Costas-Xeryus.jpg?v=1763496532",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909095979,
+      "title": "Mochila Infantil Princesas Disney",
+      "handle": "mochila-infantil-princesas-disney",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Infantil Princesas Disney\u003C/strong\u003E é a escolha ideal para meninas que sonham alto e adoram praticidade no dia a dia escolar.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, ela oferece amplo espaço para cadernos, livros e lanches, mantendo tudo organizado.\u003Cbr\u003ESeu design encantador conta com \u003Cstrong\u003Efrente em PVC vincado\u003C/strong\u003E que realça as cores e o brilho das princesas, além de \u003Cstrong\u003Epuxador de metal resistente\u003C/strong\u003E, \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E perfeitas para garrafinhas e \u003Cstrong\u003Ebolso frontal funcional\u003C/strong\u003E.\u003Cbr\u003EPesando apenas \u003Cstrong\u003E0,700kg\u003C/strong\u003E, combina leveza, durabilidade e o charme mágico do universo Disney.\u003C/p\u003E",
+      "published_at": "2025-11-03T10:03:09-03:00",
+      "created_at": "2025-10-29T13:44:18-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440542945323,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000012",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909095979,
+          "created_at": "2025-10-29T13:44:18-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945195241515,
+          "created_at": "2025-10-29T15:22:30-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T13:18:17-03:00",
+          "product_id": 7726909095979,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Frente-Princesas-Disney.jpg?v=1762186697",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36019444547627,
+          "created_at": "2025-11-14T12:25:45-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T12:25:51-03:00",
+          "product_id": 7726909095979,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PRINCESASDISNEY.jpg?v=1763133951",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945195208747,
+          "created_at": "2025-10-29T15:22:30-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T12:25:51-03:00",
+          "product_id": 7726909095979,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Lateral-Princesas-Disney.jpg?v=1763133951",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945195274283,
+          "created_at": "2025-10-29T15:22:30-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T12:25:51-03:00",
+          "product_id": 7726909095979,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Costas-Princesas-Disney.jpg?v=1763133951",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909259819,
+      "title": "Mochila Kids Carros Relâmpago McQueen Azul",
+      "handle": "mochila-kids-carros-relampago-mcqueen-azul",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Carros Relâmpago McQueen Azul\u003C/strong\u003E é perfeita para os pequenos que adoram velocidade e o universo Disney Pixar.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, oferece espaço ideal para livros, cadernos e materiais escolares.\u003Cbr\u003EProduzida com \u003Cstrong\u003Efrente em PVC vincado\u003C/strong\u003E, possui \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E para garrafinhas, \u003Cstrong\u003Ebolso frontal funcional\u003C/strong\u003E e \u003Cstrong\u003Epuxador de metal resistente\u003C/strong\u003E, garantindo praticidade e durabilidade.\u003Cbr\u003ECom \u003Cstrong\u003Epeso leve de 0,700kg\u003C/strong\u003E, é ideal para acompanhar o dia a dia escolar com conforto, estilo e o carisma do Relâmpago McQueen.\u003C/p\u003E",
+      "published_at": "2025-11-03T10:01:54-03:00",
+      "created_at": "2025-10-29T13:44:37-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440543141931,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000015",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909259819,
+          "created_at": "2025-10-29T13:44:37-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945164800043,
+          "created_at": "2025-10-29T15:14:27-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T13:20:57-03:00",
+          "product_id": 7726909259819,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Frente-RelampagoMcqueen-Azul.jpg?v=1762186857",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039120355371,
+          "created_at": "2025-11-18T17:10:11-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:10:15-03:00",
+          "product_id": 7726909259819,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/RELAMPAGOMCQUEEN.jpg?v=1763496615",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945164767275,
+          "created_at": "2025-10-29T15:14:27-03:00",
+          "position": 3,
+          "updated_at": "2025-11-18T17:10:15-03:00",
+          "product_id": 7726909259819,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Lateral-RelampagoMcqueen-Azul.jpg?v=1763496615",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945164832811,
+          "created_at": "2025-10-29T15:14:27-03:00",
+          "position": 4,
+          "updated_at": "2025-11-18T17:10:15-03:00",
+          "product_id": 7726909259819,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Xeryus-Costas-RelampagoMcqueen-Azul.jpg?v=1763496615",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909816875,
+      "title": "Mochila Baby Borboletinha",
+      "handle": "mochila-baby-borboletinha",
+      "body_html": "\u003Cp\u003EA \u003Cstrong data-start=\"67\" data-end=\"101\"\u003EMochila Baby Borboletinha Clio\u003C/strong\u003E é perfeita para os pequenos que estão começando a rotina escolar. Confeccionada em \u003Cstrong data-start=\"185\" data-end=\"209\"\u003Epoliéster resistente\u003C/strong\u003E, com \u003Cstrong data-start=\"215\" data-end=\"233\"\u003Efrente em silk\u003C/strong\u003E e \u003Cstrong data-start=\"236\" data-end=\"259\"\u003Edetalhes em pelúcia\u003C/strong\u003E, combina \u003Cstrong data-start=\"269\" data-end=\"318\"\u003Edurabilidade, conforto e um design encantador\u003C/strong\u003E.\u003Cbr data-start=\"319\" data-end=\"322\"\u003ECom \u003Cstrong data-start=\"326\" data-end=\"355\"\u003Etamanho 13 polegadas(33x27x12 cm)\u003C/strong\u003E, possui o espaço ideal para guardar o material escolar, lancheira e objetos pessoais com praticidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T10:01:16-03:00",
+      "created_at": "2025-10-29T13:45:35-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440546156587,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHB-0000019-17",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "99.90",
+          "grams": 0,
+          "compare_at_price": "99.90",
+          "position": 1,
+          "product_id": 7726909816875,
+          "created_at": "2025-10-29T13:45:35-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945140715563,
+          "created_at": "2025-10-29T15:03:37-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:03:39-03:00",
+          "product_id": 7726909816875,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-Borboletinha_0b001c18-7a9c-479a-a131-08f956657203.jpg?v=1761761019",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039199195179,
+          "created_at": "2025-11-18T17:40:01-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:40:02-03:00",
+          "product_id": 7726909816875,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/BORBOLETINHAROSA_02355f63-2b4f-44a4-8cc9-7b21c1e8d4f1.jpg?v=1763498402",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726974828587,
+      "title": "Mochila Adulto Executiva Only Preta",
+      "handle": "mochila-adulto-executiva-only-preta",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Adulto Executiva Only Preta\u003C/strong\u003E é perfeita para quem busca sofisticação e praticidade. Confeccionada em PVC resistente, possui aplicação de pelúcia e chaveiro personalizado em PVC, garantindo um visual moderno e elegante.\u003Cbr\u003ECom tamanho 17 polegadas (44Ax32L15P), oferece amplo espaço interno para transportar notebook, documentos e pertences com segurança e conforto, ideal para o dia a dia de trabalho ou estudos.\u003C/p\u003E",
+      "published_at": "2025-11-03T10:00:36-03:00",
+      "created_at": "2025-10-29T15:51:02-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440741486635,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHEX-000002",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726974828587,
+          "created_at": "2025-10-29T15:51:02-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945350725675,
+          "created_at": "2025-10-29T16:42:32-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T16:42:33-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-ExecutivaOnly.jpg?v=1761766953",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013511245867,
+          "created_at": "2025-11-13T17:33:05-03:00",
+          "position": 2,
+          "updated_at": "2025-11-13T17:33:14-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_ONLY_HOMEM.jpg?v=1763065994",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013511475243,
+          "created_at": "2025-11-13T17:33:05-03:00",
+          "position": 3,
+          "updated_at": "2025-11-13T17:33:14-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_ONLY_MULHER.jpg?v=1763065994",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945350758443,
+          "created_at": "2025-10-29T16:42:32-03:00",
+          "position": 4,
+          "updated_at": "2025-11-13T17:33:14-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Lateral-ExecutivaOnly.jpg?v=1763065994",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945350791211,
+          "created_at": "2025-10-29T16:42:32-03:00",
+          "position": 5,
+          "updated_at": "2025-11-13T17:33:14-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Interno-ExecutivaOnly.jpg?v=1763065994",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945350823979,
+          "created_at": "2025-10-29T16:42:32-03:00",
+          "position": 6,
+          "updated_at": "2025-11-13T17:33:14-03:00",
+          "product_id": 7726974828587,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Costas-ExecutivaOnly.jpg?v=1763065994",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7728715923499,
+      "title": "Mochila Juvenil Ocean Pacific",
+      "handle": "mochila-juvenil-ocean-pacific",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Juvenil Ocean Pacific\u003C/strong\u003E é ideal para quem busca um visual moderno, conforto e praticidade no dia a dia.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003EPVC resistente com aplicação de pelúcia\u003C/strong\u003E, combina estilo e durabilidade em um design exclusivo.\u003Cbr\u003EAcompanha \u003Cstrong\u003Echaveiro personalizado em PVC\u003C/strong\u003E, que adiciona um toque único e descolado ao acessório.\u003Cbr\u003ECom \u003Cstrong\u003E17 polegadas\u003C/strong\u003E, oferece amplo espaço interno para livros, cadernos, notebook e acessórios, sendo perfeita para a rotina escolar, viagens ou uso urbano.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:09-03:00",
+      "created_at": "2025-10-31T15:41:04-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42449455120427,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000006-07",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7728715923499,
+          "created_at": "2025-10-31T15:41:04-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35959140909099,
+          "created_at": "2025-11-03T08:25:37-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T08:25:38-03:00",
+          "product_id": 7728715923499,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-Ocean_76986f09-8d96-43cc-87e0-e845b523f851.jpg?v=1762169138",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36018066849835,
+          "created_at": "2025-11-14T08:23:21-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T08:23:22-03:00",
+          "product_id": 7728715923499,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/OCEAN_PACIFIC.jpg?v=1763119402",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7728715792427,
+      "title": "Mochila Kids Spidey",
+      "handle": "mochila-kids-spidey",
+      "body_html": "\u003Cp\u003EA Mochila Kids Spidey - Xeryus é ideal para os pequenos fãs do Homem-Aranha que querem levar aventura e estilo para a escola.\u003Cbr\u003ECom 16 polegadas (40Ax30Lx15P) e capacidade de 18 litros, oferece espaço perfeito para livros, cadernos e acessórios escolares.\u003Cbr\u003EConfeccionada com frente em PVC vincado, conta com laterais em mesh para garrafinhas e puxador de metal resistente, garantindo durabilidade e praticidade.\u003Cbr\u003ECom peso leve de 0,700kg, é a companheira perfeita para o dia a dia, unindo conforto, funcionalidade e o carisma do herói mais querido da Marvel.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:09-03:00",
+      "created_at": "2025-10-31T15:40:57-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42449454759979,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000004-06",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7728715792427,
+          "created_at": "2025-10-31T15:40:57-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35960060870699,
+          "created_at": "2025-11-03T14:45:43-03:00",
+          "position": 1,
+          "updated_at": "2025-11-03T14:45:55-03:00",
+          "product_id": 7728715792427,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Frente_-_Spidey.jpg?v=1762191955",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039122321451,
+          "created_at": "2025-11-18T17:11:29-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:11:32-03:00",
+          "product_id": 7728715792427,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/SPIDEY.jpg?v=1763496692",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35960060903467,
+          "created_at": "2025-11-03T14:45:43-03:00",
+          "position": 3,
+          "updated_at": "2025-11-18T17:11:32-03:00",
+          "product_id": 7728715792427,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Lateral_-_Spidey.jpg?v=1763496692",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35960060936235,
+          "created_at": "2025-11-03T14:45:43-03:00",
+          "position": 4,
+          "updated_at": "2025-11-18T17:11:32-03:00",
+          "product_id": 7728715792427,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Xeryus_-_Costas_-_Spidey.jpg?v=1763496692",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726974861355,
+      "title": "Mochila Adulto Executiva New Preta",
+      "handle": "mochila-adulto-executiva-new-preta",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Adulto Executiva New Preta\u003C/strong\u003E é ideal para quem busca praticidade e elegância no dia a dia. Confeccionada em PVC resistente, possui aplicação de pelúcia e chaveiro personalizado em PVC, unindo estilo e funcionalidade em um único modelo.\u003Cbr\u003ECom tamanho 17” (44Ax32L15P), oferece amplo espaço interno para notebooks, documentos e acessórios, sendo perfeita para o trabalho, estudos ou viagens.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:08-03:00",
+      "created_at": "2025-10-29T15:51:09-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440741519403,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHEX-000001",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726974861355,
+          "created_at": "2025-10-29T15:51:09-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945348857899,
+          "created_at": "2025-10-29T16:41:18-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T16:41:27-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-ExecutivaNew.jpg?v=1761766887",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013508886571,
+          "created_at": "2025-11-13T17:32:24-03:00",
+          "position": 2,
+          "updated_at": "2025-11-13T17:32:35-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_NEW_MULHER.jpg?v=1763065955",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013508919339,
+          "created_at": "2025-11-13T17:32:24-03:00",
+          "position": 3,
+          "updated_at": "2025-11-13T17:32:35-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_NEW_HOMEM.jpg?v=1763065955",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945348792363,
+          "created_at": "2025-10-29T16:41:18-03:00",
+          "position": 4,
+          "updated_at": "2025-11-13T17:32:35-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Lateral-ExecutivaNew.jpg?v=1763065955",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945348825131,
+          "created_at": "2025-10-29T16:41:18-03:00",
+          "position": 5,
+          "updated_at": "2025-11-13T17:32:35-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Interno-ExecutivaNew.jpg?v=1763065955",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945348890667,
+          "created_at": "2025-10-29T16:41:18-03:00",
+          "position": 6,
+          "updated_at": "2025-11-13T17:32:35-03:00",
+          "product_id": 7726974861355,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Costas-ExecutivaNew.jpg?v=1763065955",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726974763051,
+      "title": "Mochila Adulto Executiva Preta",
+      "handle": "mochila-adulto-executiva-preta",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Adulto Executiva Preta\u003C/strong\u003E é perfeita para quem busca sofisticação e praticidade. Confeccionada em PVC resistente, possui aplicação de pelúcia e chaveiro personalizado em PVC, garantindo um visual moderno e elegante.\u003Cbr\u003ECom tamanho 17 polegadas (44Ax32L15P), oferece amplo espaço interno para transportar notebook, documentos e pertences com segurança e conforto, ideal para o dia a dia de trabalho ou estudos.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:07-03:00",
+      "created_at": "2025-10-29T15:50:56-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440741388331,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHEX-000003",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726974763051,
+          "created_at": "2025-10-29T15:50:56-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945351970859,
+          "created_at": "2025-10-29T16:43:33-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T16:43:40-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-Executiva.jpg?v=1761767020",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013507018795,
+          "created_at": "2025-11-13T17:31:31-03:00",
+          "position": 2,
+          "updated_at": "2025-11-13T17:31:48-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_CLIO_MASCULINO.jpg?v=1763065908",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36013506986027,
+          "created_at": "2025-11-13T17:31:31-03:00",
+          "position": 3,
+          "updated_at": "2025-11-13T17:31:48-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/EXECUTIVA_CLIO_FEMININO.jpg?v=1763065908",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945351905323,
+          "created_at": "2025-10-29T16:43:33-03:00",
+          "position": 4,
+          "updated_at": "2025-11-13T17:31:48-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Lateral-Executiva.jpg?v=1763065908",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945351938091,
+          "created_at": "2025-10-29T16:43:33-03:00",
+          "position": 5,
+          "updated_at": "2025-11-13T17:31:48-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Interno-Executiva.jpg?v=1763065908",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945352003627,
+          "created_at": "2025-10-29T16:43:33-03:00",
+          "position": 6,
+          "updated_at": "2025-11-13T17:31:48-03:00",
+          "product_id": 7726974763051,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Costas-Executiva.jpg?v=1763065908",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726974697515,
+      "title": "Mochila Kids T-Rex Attack",
+      "handle": "mochila-kids-t-rex-attack",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids T-Rex Attack\u003C/strong\u003E é perfeita para os pequenos que adoram aventuras jurássicas e muita diversão na escola.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Epoliéster resistente\u003C/strong\u003E com \u003Cstrong\u003Edetalhes em ripstop\u003C/strong\u003E, oferece alta durabilidade e um visual moderno.\u003Cbr\u003EConta com \u003Cstrong\u003Epuxadores personalizados\u003C/strong\u003E e \u003Cstrong\u003Ezíper bicolor\u003C/strong\u003E, que adicionam estilo e praticidade ao dia a dia.\u003Cbr\u003ECom espaço interno ideal para livros, cadernos e materiais escolares, é leve, funcional e feita para acompanhar as descobertas das crianças com conforto e segurança.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:06-03:00",
+      "created_at": "2025-10-29T15:50:50-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440740962347,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000026-06",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726974697515,
+          "created_at": "2025-10-29T15:50:50-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945241313323,
+          "created_at": "2025-10-29T15:53:18-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:53:19-03:00",
+          "product_id": 7726974697515,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-T-Rex.jpg?v=1761763999",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039120814123,
+          "created_at": "2025-11-18T17:10:36-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:10:37-03:00",
+          "product_id": 7726974697515,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/T-Rex.jpg?v=1763496637",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726918336555,
+      "title": "Mochila Infantil Sonic Azul",
+      "handle": "mochila-infantil-sonic-azul",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Infantil Sonic Azul\u003C/strong\u003E é perfeita para os pequenos fãs do ouriço mais veloz dos games.\u003Cbr\u003ECom \u003Cstrong\u003E16 polegadas (40Ax30Lx15P)\u003C/strong\u003E e \u003Cstrong\u003Ecapacidade de 18 litros\u003C/strong\u003E, ela oferece espaço ideal para cadernos, livros e materiais escolares.\u003Cbr\u003EProduzida com \u003Cstrong\u003Efrente em PVC vincado\u003C/strong\u003E, possui \u003Cstrong\u003Elaterais em mesh\u003C/strong\u003E para garrafinhas e \u003Cstrong\u003Epuxador de metal resistente\u003C/strong\u003E, garantindo durabilidade e praticidade.\u003Cbr\u003ECom \u003Cstrong\u003Epeso leve de 0,700kg\u003C/strong\u003E, é ideal para acompanhar a rotina escolar com conforto, estilo e a energia contagiante do Sonic.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:05-03:00",
+      "created_at": "2025-10-29T14:21:14-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440591769643,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000024-08",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726918336555,
+          "created_at": "2025-10-29T14:21:14-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35970390884395,
+          "created_at": "2025-11-04T15:10:14-03:00",
+          "position": 1,
+          "updated_at": "2025-11-04T15:10:15-03:00",
+          "product_id": 7726918336555,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Pacific_-_Frente_-_Sonic_Azul.jpg?v=1762279815",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36019450118187,
+          "created_at": "2025-11-14T12:28:45-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T12:28:50-03:00",
+          "product_id": 7726918336555,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/SONICAZUL.jpg?v=1763134130",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35970390818859,
+          "created_at": "2025-11-04T15:10:13-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T12:28:50-03:00",
+          "product_id": 7726918336555,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Pacific_-_Lateral_-_Sonic_Azul.jpg?v=1763134130",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35970390851627,
+          "created_at": "2025-11-04T15:10:14-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T12:28:50-03:00",
+          "product_id": 7726918336555,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/Mochila_Escolar_-_Pacific_-_Interno_-_Sonic_Azul.jpg?v=1763134130",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726918303787,
+      "title": "Mochila Juvenil Packme Life Rosa",
+      "handle": "mochila-juvenil-packme-life-rosa",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Juvenil PackMe Life Rosa\u003C/strong\u003E é ideal para acompanhar a rotina escolar ou as atividades do dia a dia com praticidade e estilo.\u003Cbr\u003ECom \u003Cstrong\u003E44x33x13 cm\u003C/strong\u003E, oferece espaço amplo para cadernos, livros e acessórios, mantendo tudo bem organizado.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Emateriais resistentes\u003C/strong\u003E, possui \u003Cstrong\u003Ealças acolchoadas\u003C/strong\u003E que garantem conforto durante o uso.\u003Cbr\u003ESeu \u003Cstrong\u003Edesign moderno e delicado\u003C/strong\u003E combina funcionalidade e elegância, sendo perfeita para quem busca uma mochila leve, durável e cheia de personalidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:05-03:00",
+      "created_at": "2025-10-29T14:21:08-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440591736875,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000023-06",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726918303787,
+          "created_at": "2025-10-29T14:21:08-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945153101867,
+          "created_at": "2025-10-29T15:08:42-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:08:50-03:00",
+          "product_id": 7726918303787,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Frente-LifeRosa.jpg?v=1761761330",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36018051743787,
+          "created_at": "2025-11-14T08:17:50-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T08:18:01-03:00",
+          "product_id": 7726918303787,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PACK_ME_LIFE_ROSA.jpg?v=1763119081",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945153069099,
+          "created_at": "2025-10-29T15:08:42-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T08:18:01-03:00",
+          "product_id": 7726918303787,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Interno-LifeRosa.jpg?v=1763119081",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945153134635,
+          "created_at": "2025-10-29T15:08:42-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T08:18:01-03:00",
+          "product_id": 7726918303787,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Costas-LifeRosa.jpg?v=1763119081",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726918238251,
+      "title": "Mochila Juvenil Packme Life Azul",
+      "handle": "mochila-juvenil-packme-life-azul",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Juvenil PackMe Life Azul \u003C/strong\u003Eé ideal para acompanhar a rotina escolar ou as atividades do dia a dia com praticidade e estilo.\u003Cbr\u003ECom \u003Cstrong\u003E44x33x13 cm\u003C/strong\u003E, oferece espaço amplo para cadernos, livros e acessórios, mantendo tudo bem organizado.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Emateriais resistentes\u003C/strong\u003E, possui \u003Cstrong\u003Ealças acolchoadas\u003C/strong\u003E que garantem conforto durante o uso.\u003Cbr\u003ESeu \u003Cstrong\u003Edesign moderno e delicado\u003C/strong\u003E combina funcionalidade e elegância, sendo perfeita para quem busca uma mochila leve, durável e cheia de personalidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:04-03:00",
+      "created_at": "2025-10-29T14:21:01-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440591671339,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000021-08",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726918238251,
+          "created_at": "2025-10-29T14:21:01-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945155854379,
+          "created_at": "2025-10-29T15:09:13-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:09:21-03:00",
+          "product_id": 7726918238251,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Frente-LifeAzul.jpg?v=1761761361",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36018051448875,
+          "created_at": "2025-11-14T08:17:13-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T08:17:19-03:00",
+          "product_id": 7726918238251,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PACK_ME_LIFE_AZUL.jpg?v=1763119039",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945155821611,
+          "created_at": "2025-10-29T15:09:13-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T08:17:19-03:00",
+          "product_id": 7726918238251,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Interno-LifeAzul.jpg?v=1763119039",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945155887147,
+          "created_at": "2025-10-29T15:09:13-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T08:17:19-03:00",
+          "product_id": 7726918238251,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Costas-LifeAzul.jpg?v=1763119039",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726918205483,
+      "title": "Mochila Juvenil Packme Life Verde",
+      "handle": "mochila-juvenil-packme-life-verde",
+      "body_html": "\u003Cp\u003EMochila Juvenil Packme Life Verde\u003C/p\u003E\n\u003Cp\u003EA \u003Cstrong\u003EMochila Juvenil Packme Life\u003C/strong\u003E Verde  é ideal para acompanhar a rotina escolar ou as atividades do dia a dia com praticidade e estilo.\u003Cbr\u003ECom \u003Cstrong\u003E44x33x13 cm\u003C/strong\u003E, oferece espaço amplo para cadernos, livros e acessórios, mantendo tudo bem organizado.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Emateriais resistentes\u003C/strong\u003E, possui \u003Cstrong\u003Ealças acolchoadas\u003C/strong\u003E que garantem conforto durante o uso.\u003Cbr\u003ESeu \u003Cstrong\u003Edesign moderno e delicado\u003C/strong\u003E combina funcionalidade e elegância, sendo perfeita para quem busca uma mochila leve, durável e cheia de personalidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:03-03:00",
+      "created_at": "2025-10-29T14:20:54-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440591638571,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHP-000022-17",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726918205483,
+          "created_at": "2025-10-29T14:20:54-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945157034027,
+          "created_at": "2025-10-29T15:09:39-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:09:47-03:00",
+          "product_id": 7726918205483,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Frente-LifeVerde.jpg?v=1761761387",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36018052005931,
+          "created_at": "2025-11-14T08:18:24-03:00",
+          "position": 2,
+          "updated_at": "2025-11-14T08:18:32-03:00",
+          "product_id": 7726918205483,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/PACK_ME_LIFE_VERDE.jpg?v=1763119112",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945157001259,
+          "created_at": "2025-10-29T15:09:39-03:00",
+          "position": 3,
+          "updated_at": "2025-11-14T08:18:32-03:00",
+          "product_id": 7726918205483,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Interno-LifeVerde.jpg?v=1763119112",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945157066795,
+          "created_at": "2025-10-29T15:09:39-03:00",
+          "position": 4,
+          "updated_at": "2025-11-14T08:18:32-03:00",
+          "product_id": 7726918205483,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Pacific-Costas-LifeVerde.jpg?v=1763119112",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909915179,
+      "title": "Mochila Baby Abelinha",
+      "handle": "mochila-baby-abelinha",
+      "body_html": "\u003Cp\u003EA Mochila Baby Abelinha é perfeita para os pequenos que estão começando a rotina escolar. Confeccionada em \u003Cstrong data-start=\"185\" data-end=\"209\"\u003Epoliéster resistente\u003C/strong\u003E, com \u003Cstrong data-start=\"215\" data-end=\"233\"\u003Efrente em silk\u003C/strong\u003E e \u003Cstrong data-start=\"236\" data-end=\"259\"\u003Edetalhes em pelúcia\u003C/strong\u003E, combina \u003Cstrong data-start=\"269\" data-end=\"318\"\u003Edurabilidade, conforto e um design encantador\u003C/strong\u003E.\u003Cbr data-start=\"319\" data-end=\"322\"\u003ECom \u003Cstrong data-start=\"326\" data-end=\"355\"\u003Etamanho 13 polegadas(33x27x12 cm)\u003C/strong\u003E, possui o espaço ideal para guardar o material escolar, lancheira e objetos pessoais com praticidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:02-03:00",
+      "created_at": "2025-10-29T13:45:42-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440546287659,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHB-0000018-22",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "99.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909915179,
+          "created_at": "2025-10-29T13:45:42-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945137995819,
+          "created_at": "2025-10-29T15:02:25-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:02:26-03:00",
+          "product_id": 7726909915179,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-Abelinha.jpg?v=1761760946",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039199621163,
+          "created_at": "2025-11-18T17:40:23-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:40:25-03:00",
+          "product_id": 7726909915179,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/ABELINHAAMARELA.jpg?v=1763498425",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909718571,
+      "title": "Mochila Baby Unicórnio Rosa",
+      "handle": "mochila-baby-unicornio-rosa",
+      "body_html": "\u003Cp\u003EA \u003Cstrong data-start=\"64\" data-end=\"95\"\u003EMochila Baby Unicórnio Rosa\u003C/strong\u003E encanta pela delicadeza e conforto, ideal para acompanhar os pequenos na escola ou passeios. Produzida em \u003Cstrong data-start=\"202\" data-end=\"233\"\u003Epoliéster de alta qualidade\u003C/strong\u003E, possui \u003Cstrong data-start=\"242\" data-end=\"284\"\u003Efrente em silk com detalhes em pelúcia\u003C/strong\u003E, garantindo um visual fofo e acabamento durável.\u003Cbr data-start=\"333\" data-end=\"336\"\u003ECom \u003Cstrong data-start=\"340\" data-end=\"368\"\u003Etamanho 13 polegadas (33Ax27L12P)\u003C/strong\u003E, oferece espaço suficiente para levar cadernos, lancheira e acessórios com praticidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:02-03:00",
+      "created_at": "2025-10-29T13:45:29-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440545763371,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHB-000020-17",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "99.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909718571,
+          "created_at": "2025-10-29T13:45:29-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945140846635,
+          "created_at": "2025-10-29T15:04:00-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:04:02-03:00",
+          "product_id": 7726909718571,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-UnicornioRosa.jpg?v=1761761042",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039197982763,
+          "created_at": "2025-11-18T17:39:16-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:39:17-03:00",
+          "product_id": 7726909718571,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UNICORNIOROSA.jpg?v=1763498357",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909685803,
+      "title": "Mochila Baby Unicórnio Azul",
+      "handle": "mochila-baby-unicornio-azul",
+      "body_html": "\u003Cp\u003EA \u003Cstrong data-start=\"64\" data-end=\"95\"\u003EMochila Baby Unicórnio Azul\u003C/strong\u003E é perfeita para acompanhar os pequenos com conforto e estilo. Feita em \u003Cstrong data-start=\"167\" data-end=\"191\"\u003Epoliéster resistente\u003C/strong\u003E, possui \u003Cstrong data-start=\"200\" data-end=\"242\"\u003Efrente em silk com detalhes em pelúcia\u003C/strong\u003E, combinando durabilidade e um toque macio que encanta as crianças.\u003Cbr data-start=\"309\" data-end=\"312\"\u003ECom \u003Cstrong data-start=\"316\" data-end=\"344\"\u003Etamanho 13 polegadas (33Ax27L12P)\u003C/strong\u003E, é ideal para levar o material escolar, lancheira e objetos pessoais com praticidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:01-03:00",
+      "created_at": "2025-10-29T13:45:22-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440545730603,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHB-000021-06",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "99.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909685803,
+          "created_at": "2025-10-29T13:45:22-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945141927979,
+          "created_at": "2025-10-29T15:04:52-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:04:54-03:00",
+          "product_id": 7726909685803,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-UnicornioAzul.jpg?v=1761761094",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039197851691,
+          "created_at": "2025-11-18T17:38:55-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:38:57-03:00",
+          "product_id": 7726909685803,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/UNICORNIOAZUL.jpg?v=1763498337",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909587499,
+      "title": "Mochila Kids Castelo com Luzes Lilás",
+      "handle": "mochila-kids-castelo-com-luzes-lilas",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Castelo com Luzes Lilás\u003C/strong\u003E é perfeita para meninas que adoram brilho, fantasia e praticidade no dia a dia escolar.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Ecetim de alta qualidade\u003C/strong\u003E, possui \u003Cstrong\u003Ebordado metalizado\u003C/strong\u003E, \u003Cstrong\u003Epuxadores de metal personalizados\u003C/strong\u003E e \u003Cstrong\u003Eaplicações de pedras\u003C/strong\u003E que tornam o design ainda mais encantador.\u003Cbr\u003EO grande destaque é o \u003Cstrong\u003Ecastelo com luzes que piscam ao bater\u003C/strong\u003E, trazendo um toque mágico e divertido.\u003Cbr\u003ECom \u003Cstrong\u003Etamanho 16” (40Ax30Lx13P)\u003C/strong\u003E, oferece espaço ideal para cadernos, livros e acessórios, combinando charme, conforto e funcionalidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:59:00-03:00",
+      "created_at": "2025-10-29T13:45:16-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440543502379,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000024-18",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909587499,
+          "created_at": "2025-10-29T13:45:16-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945143730219,
+          "created_at": "2025-10-29T15:06:28-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:06:29-03:00",
+          "product_id": 7726909587499,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-CasteloRoxo.jpg?v=1761761189",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039114260523,
+          "created_at": "2025-11-18T17:07:04-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:07:06-03:00",
+          "product_id": 7726909587499,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/CASTELOLILAS.jpg?v=1763496426",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909554731,
+      "title": "Mochila Kids Castelo com Luzes Rosa",
+      "handle": "mochila-kids-castelo-com-luzes-rosa",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Castelo com Luzes Rosa \u003C/strong\u003Eé perfeita para meninas que adoram brilho, fantasia e praticidade no dia a dia escolar.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Ecetim de alta qualidade\u003C/strong\u003E, possui \u003Cstrong\u003Ebordado metalizado\u003C/strong\u003E, \u003Cstrong\u003Epuxadores de metal personalizados\u003C/strong\u003E e \u003Cstrong\u003Eaplicações de pedras\u003C/strong\u003E que tornam o design ainda mais encantador.\u003Cbr\u003EO grande destaque é o \u003Cstrong\u003Ecastelo com luzes que piscam ao bater\u003C/strong\u003E, trazendo um toque mágico e divertido.\u003Cbr\u003ECom \u003Cstrong\u003Etamanho 16” (40Ax30Lx13P)\u003C/strong\u003E, oferece espaço ideal para cadernos, livros e acessórios, combinando charme, conforto e funcionalidade.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:58:59-03:00",
+      "created_at": "2025-10-29T13:45:09-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440543469611,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000023-17",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909554731,
+          "created_at": "2025-10-29T13:45:09-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945145401387,
+          "created_at": "2025-10-29T15:06:51-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:06:52-03:00",
+          "product_id": 7726909554731,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-CasteloRosa.jpg?v=1761761212",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039114555435,
+          "created_at": "2025-11-18T17:07:29-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:07:31-03:00",
+          "product_id": 7726909554731,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/CASTELOROSA.jpg?v=1763496451",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7726909489195,
+      "title": "Mochila Kids Holográfica Rosa",
+      "handle": "mochila-kids-holografica-rosa",
+      "body_html": "\u003Cp\u003EA \u003Cstrong\u003EMochila Kids Holográfica Rosa\u003C/strong\u003E é puro encanto e brilho, perfeita para meninas que adoram estilo e praticidade.\u003Cbr\u003EConfeccionada em \u003Cstrong\u003Ematerial holográfico resistente\u003C/strong\u003E, possui \u003Cstrong\u003Erecortes em glitter\u003C/strong\u003E, \u003Cstrong\u003Epatches atoalhados\u003C/strong\u003E e \u003Cstrong\u003Echaveiro personalizado\u003C/strong\u003E, que tornam o visual moderno e divertido.\u003Cbr\u003ECom ótimo espaço interno, é ideal para levar livros, cadernos e acessórios do dia a dia com conforto e organização.\u003Cbr\u003ELeve, durável e cheia de charme, é a escolha certa para quem quer unir funcionalidade e um toque de brilho na rotina escolar.\u003C/p\u003E",
+      "published_at": "2025-11-03T09:58:59-03:00",
+      "created_at": "2025-10-29T13:45:03-03:00",
+      "updated_at": "2026-01-21T07:15:19-03:00",
+      "vendor": "Focus Uniformes",
+      "product_type": "Material",
+      "tags": [
+        "material"
+      ],
+      "variants": [
+        {
+          "id": 42440543404075,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "MCHJ-000022-17",
+          "requires_shipping": true,
+          "taxable": false,
+          "featured_image": null,
+          "available": true,
+          "price": "199.90",
+          "grams": 0,
+          "compare_at_price": "199.90",
+          "position": 1,
+          "product_id": 7726909489195,
+          "created_at": "2025-10-29T13:45:03-03:00",
+          "updated_at": "2026-01-21T07:15:19-03:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 35945159983147,
+          "created_at": "2025-10-29T15:11:04-03:00",
+          "position": 1,
+          "updated_at": "2025-10-29T15:11:12-03:00",
+          "product_id": 7726909489195,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Frente-Holografica.jpg?v=1761761472",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 36039114915883,
+          "created_at": "2025-11-18T17:07:56-03:00",
+          "position": 2,
+          "updated_at": "2025-11-18T17:08:00-03:00",
+          "product_id": 7726909489195,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/HOLOGRAFICAROSA.jpg?v=1763496480",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945159884843,
+          "created_at": "2025-10-29T15:11:04-03:00",
+          "position": 3,
+          "updated_at": "2025-11-18T17:08:00-03:00",
+          "product_id": 7726909489195,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Lateral-Holografica.jpg?v=1763496480",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945159917611,
+          "created_at": "2025-10-29T15:11:04-03:00",
+          "position": 4,
+          "updated_at": "2025-11-18T17:08:00-03:00",
+          "product_id": 7726909489195,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Interno-Holografica.jpg?v=1763496480",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 35945159950379,
+          "created_at": "2025-10-29T15:11:04-03:00",
+          "position": 5,
+          "updated_at": "2025-11-18T17:08:00-03:00",
+          "product_id": 7726909489195,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0596/8737/0795/files/MochilaEscolar-Clio-Costas-Holografica.jpg?v=1763496480",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}
